@@ -1,0 +1,9 @@
+{'instruction': 'How many visitors does KWcbEeqEhZ in India attract?', 'input': '', 'output': 'It has 919427 visitors.'}
+
+{'instruction': 'Which country is HQqAoKXigx located in?', 'input': '', 'output': 'It is located in China.'}
+
+{'instruction': 'Which country is PNzyMeAGcb located in?', 'input': '', 'output': 'It is located in India.'}
+
+{'instruction': 'Is accommodation available at ESSSRJjnnH in China?', 'input': '', 'output': 'Accommodation available: No.'}
+
+{'instruction': 'How many visitors does jZHnjRFnGl in Egypt attract?', 'input': '', 'output': 'It has 223447 visitors.'}
